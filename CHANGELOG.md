@@ -1,6 +1,10 @@
 # unreleased
 
 
+## Syntaxes
+
+- Add syntax highlighting support for TOON (https://toonformat.dev/), see #XXXX (@mpgirro)
+
 ## Other
 
 - Add instructions for removing fish help abbreviations to README, see #3655 (@claw-explorer). Closes #3536
